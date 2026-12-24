@@ -1,0 +1,169 @@
+{
+ "categories": [
+  "Productividad",
+  "Entretenimiento",
+  "Herramientas",
+  "Educación",
+  "Juegos",
+  "Diseño y Arte",
+  "IA y Chat"
+ ],
+ "apps": [
+  {
+   "id": "nook",
+   "name": "Nook",
+   "version": "0.66.0",
+   "category": "Productividad",
+   "icon": "app-nook.svg",
+   "tagline": "Tus páginas y notas, también sin conexión.",
+   "description": "Organizá tus páginas y notas en un árbol, con vista de calendario, mapas mentales y fórmulas. Funciona sin conexión.",
+   "details": [
+    "Instalador para Windows."
+   ],
+   "downloads": [
+    {
+     "id": "win",
+     "label": "Windows",
+     "os": "windows",
+     "kind": "installer",
+     "primary": true,
+     "filename": "Nook-0.66.0-setup.exe",
+     "size": 81922759,
+     "drive": "1A3jDD_BcODisAhpsaDalhV2GkOMcUw-S"
+    }
+   ]
+  },
+  {
+   "id": "openuninstaller",
+   "name": "OpenUninstaller",
+   "version": "1.6.0",
+   "category": "Herramientas",
+   "icon": "app-uninstaller.svg",
+   "tagline": "Desinstalador de programas para Windows.",
+   "description": "Desinstalador de programas para Windows que además busca en el disco los rastros que dejan: carpetas, archivos, claves del registro, servicios y tareas programadas. Se descarga como un único archivo .exe.",
+   "details": [
+    "Se descarga como un único archivo .exe y no hace falta instalarlo.",
+    "Busca los rastros de un programa en carpetas, archivos, registro, servicios y tareas programadas, y muestra el riesgo de cada uno antes de borrar.",
+    "Antes de borrar claves del registro guarda una copia, y después podés deshacer. También puede crear un punto de restauración de Windows.",
+    "Incluye las apps de Microsoft Store.",
+    "Desde la 1.5.0: limpieza manual por nombre, para buscar rastros de cualquier programa aunque no figure en la lista.",
+    "Pide permisos de administrador al abrirse."
+   ],
+   "downloads": [
+    {
+     "id": "win",
+     "label": "Windows",
+     "os": "windows",
+     "kind": "program",
+     "primary": true,
+     "filename": "OpenUninstaller.exe",
+     "size": 66553168,
+     "drive": "1huIb0JsfrvZfbbWiawiSN2aAdjVCravx"
+    }
+   ]
+  },
+  {
+   "id": "othix-studio",
+   "name": "Othix Studio",
+   "version": "2.0.0",
+   "category": "Diseño y Arte",
+   "featured": true,
+   "icon": "app-othix.svg",
+   "tagline": "Editor de diseño gráfico que funciona sin conexión y sin cuenta.",
+   "description": "Editor de diseño gráfico: capas, plantillas y exportación a PNG, JPG, WebP, PDF y SVG. Funciona sin conexión ni cuenta.",
+   "details": [
+    "Todo funciona en tu equipo: sin cuenta, sin telemetría y sin peticiones a la red mientras trabajás.",
+    "Capas, plantillas, quitar el fondo de una imagen y leer el texto de una foto (OCR) sin salir del programa.",
+    "Exporta a PNG, JPG, WebP, PDF y SVG.",
+    "Se instala en tu usuario y no pide permisos de administrador.",
+    "Español, inglés y portugués completos.",
+    "Licencia MIT."
+   ],
+   "downloads": [
+    {
+     "id": "win",
+     "label": "Windows 10/11 (64 bits)",
+     "os": "windows",
+     "kind": "installer",
+     "primary": true,
+     "filename": "Othix-Studio-Setup-2.0.0.exe",
+     "size": 118650468,
+     "sha256": "544b1e2d7cd1fc95d8f4ed9adc8c4edcb809da0d700fd438c53783aedd2c349b",
+     "parts": [
+      {
+       "name": "Othix-Studio-Setup-2.0.0.exe.parte00",
+       "size": 90000000,
+       "drive": "19Ka-pR0cR37ZhAQGDu2ylAn_m0Dqzyqm"
+      },
+      {
+       "name": "Othix-Studio-Setup-2.0.0.exe.parte01",
+       "size": 28650468,
+       "drive": "18hfgv-SXdoUTI-EQypGoZhyUcZh8Rwzj"
+      }
+     ]
+    },
+    {
+     "id": "linux",
+     "label": "Linux (64 bits)",
+     "os": "linux",
+     "kind": "archive",
+     "primary": true,
+     "filename": "Othix-Studio-2.0.0-linux-x64.tar.gz",
+     "size": 134340013,
+     "sha256": "76ec138bac1675e0f0ca15b5d6a9cb9b9c96ad54c7493b539a04760bff81b33e",
+     "parts": [
+      {
+       "name": "Othix-Studio-2.0.0-linux-x64.tar.gz.parte00",
+       "size": 90000000,
+       "drive": "1PPlF9uWHP_uGiA9u-mp7Qz2vOCVNwKtP"
+      },
+      {
+       "name": "Othix-Studio-2.0.0-linux-x64.tar.gz.parte01",
+       "size": 44340013,
+       "drive": "1zjwa7ISizNqb3fIpkywxnPBnQ5VashS9"
+      }
+     ]
+    },
+    {
+     "id": "src",
+     "label": "Código fuente (zip)",
+     "os": "any",
+     "kind": "source",
+     "primary": false,
+     "filename": "othix-studio-2.0.0-fuente.zip",
+     "size": 60250071,
+     "sha256": "53f00f1fd824081417c05b5edc71b81a820853eacb0f2c9236acf2c9b262a886",
+     "drive": "1Qv5BddW6bBjPBEIQI4PIr2BaHQh9o1x5"
+    }
+   ]
+  },
+  {
+   "id": "boveda-inversiones",
+   "name": "Bóveda Inversiones",
+   "folder": "Boveda Inversiones",
+   "version": "1.4.2",
+   "category": "Herramientas",
+   "icon": "app-boveda.svg",
+   "tagline": "Análisis de tu cartera de inversiones, en Windows.",
+   "description": "Analizá tu cartera de inversiones: definí metas de asignación y compará cuánto te desviás de ellas, mirá qué tan concentrada está y cómo cayó desde sus máximos (drawdown). Versión portable para Windows de 64 bits.",
+   "details": [
+    "Versión portable para Windows de 64 bits: se descarga como un único archivo .exe y no hace falta instalarla.",
+    "Metas de asignación configurables y comparación del desvío respecto de cada meta.",
+    "Análisis de concentración de la cartera: HHI, mayor posición y posiciones efectivas.",
+    "Análisis histórico de caídas desde máximos (drawdown)."
+   ],
+   "downloads": [
+    {
+     "id": "win",
+     "label": "Windows (64 bits, portable)",
+     "os": "windows",
+     "kind": "program",
+     "primary": true,
+     "filename": "Boveda-Inversiones-portable-x64.exe",
+     "size": 137424082,
+     "drive": "1Jz1pU2PtEI_cmcS8TtG0H3fherPg_679"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+name: Compilar OpenHub
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: write # sólo para publicar la versión compilada
+
+concurrency:
+  group: compilar
+  cancel-in-progress: false
+
+jobs:
+  compilar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      # Las acciones van fijadas por su huella, no por una etiqueta que alguien podría mover.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: "1.27.x"
+          check-latest: true
+          cache: false
+
+      - name: Probar
+        run: go test ./...
+
+      - name: Compilar para Windows
+        env:
+          GOOS: windows
+          GOARCH: amd64
+          CGO_ENABLED: "0"
+          LISTA: https://raw.githubusercontent.com/${{ github.repository }}/HEAD/internal/seed/catalog.json
+        run: |
+          mkdir -p salida
+          go build -trimpath -buildvcs=false -ldflags "-s -w -H=windowsgui -X main.repoListURL=$LISTA" -o salida/OpenHub.exe .
+          (cd salida && sha256sum OpenHub.exe > SHA256.txt && cat SHA256.txt)
+
+      - name: Publicar la descarga
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "compilacion-${GITHUB_RUN_NUMBER}-${GITHUB_RUN_ATTEMPT}" salida/OpenHub.exe salida/SHA256.txt \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest \
+            --title "OpenHub (compilación ${GITHUB_RUN_NUMBER})" \
+            --notes "Descargá OpenHub.exe. Su huella SHA-256 está en SHA256.txt."
